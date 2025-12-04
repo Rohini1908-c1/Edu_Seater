@@ -1,0 +1,67 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Exam Seating Form</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="form-container">
+            <h2 class="exam"><b>Exam Seating Form (Student)</b></h2>
+            <form id="examForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="regNo">Register No:</label>
+                        <input type="text" id="regNo" name="regNo" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="examPattern">Exam Pattern:</label>
+                        <select id="examPattern" name="examPattern">
+                            <option value="Semester">Semester</option>
+                            <option value="Mid">Mid</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="branch">Branch:</label>
+                    <input type="text" id="branch" name="branch" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="branchCode">Branch Code:</label>
+                        <input type="text" id="branchCode" name="branchCode" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject:</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                </div>
+
+                <button type="button" onclick="assignSeat()">Submit</button>
+                <br><br><br>
+                <div class="form-group">
+                    <label for="seat">Your Seat:</label>
+                    <input type="text" id="seat" name="seat" placeholder="You are allocated to..." readonly>
+                </div>
+            </form>
+            <a href="https://www.vvitguntur.com/" target="_blank">
+                <img src="https://res.cloudinary.com/dy9xcggyt/image/upload/v1736696738/tonfmmzzjhza7xa45s2b.jpg" 
+                     alt="VVIT Logo" class="logo">
+              </a>
+              <div class="help-menu">
+                <button id="help-btn"><b>Help</b></button>
+                <div id="email-container" class="email-dropdown">
+                  Contact us: <br>
+                  <a href="mailto:bonthavijay1807@gmail.com">bonthavijay1807@gmail.com</a>
+                </div>
+              </div>
+        <footer>
+            &copy; EduSeat Planner
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+    </html>

@@ -1,0 +1,224 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: url('https://res.cloudinary.com/dy9xcggyt/image/upload/v1736745538/m2yq5sfr5snjnv6g2zt8.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    animation: fadeSlideIn 0.5s ease-in-out;
+}
+
+/* Container */
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 350px;
+    animation: fadeIn 0.5s ease-in-out;
+}
+#password{
+    font-family: 'Poppins', sans-serif;
+
+}
+
+/* Form Styles */
+.form-container {
+    display: flex;
+    flex-direction: column;
+    transition: all 0.5s ease-in-out;
+}
+
+.hidden {
+    display: none;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Footer */
+footer {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+}
+
+/* Logo */
+.logo {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    width: 120px;
+    height: auto;
+    
+    
+}
+
+/* Help Button & Dropdown */
+.help-menu {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* Help Button Styling */
+#help-btn {
+    background: linear-gradient(135deg, #ed4e3c, #e49c9c);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0px 5px 15px rgba(231, 76, 60, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Button Hover Effect */
+#help-btn:hover {
+    background: linear-gradient(135deg, #ff6b6b, #e74c3c);
+    transform: scale(1.1);
+    box-shadow: 0px 8px 20px rgba(231, 76, 60, 0.6);
+}
+
+/* Button Animation on Click */
+#help-btn:active {
+    transform: scale(0.95);
+}
+
+/* Help Button Icon (Optional) */
+#help-btn::before {
+    
+    font-size: 18px;
+    animation: bounce 1s infinite;
+}
+
+/* Help Dropdown */
+.email-dropdown {
+    display: none;
+    background: rgba(255, 255, 255, 0.98);
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 250px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    font-size: 16px;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+/* Show/Hide Animation */
+.email-dropdown.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.email-dropdown.hide {
+    opacity: 0;
+    transform: translateY(-10px);
+}
+
+/* Contact Info Styling */
+.email-dropdown p {
+    font-size: 17px;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+
+.email-dropdown a {
+    color: #2c3e50;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    padding: 5px;
+    transition: color 0.3s ease-in-out;
+}
+
+.email-dropdown a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+/* Help Button Bouncing Icon Animation */
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-3px);
+    }
+}
+
+/* Fade-in animation */
+
+
+/* Full Page Fade-in and Slide-in Animation */
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

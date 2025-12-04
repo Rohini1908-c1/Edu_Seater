@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduSeat Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Login Form -->
+    <div id="login-form" class="form-container">
+      <h2>EduSeat Planner</h2>
+      <p class="subtitle">Login to your account</p>
+      <form id="login">
+        <label for="role">Role:</label>
+        <select id="role" name="role">
+          <option value="student">Student</option>
+          <option value="faculty">Faculty</option>
+          <option value="admin">Admin</option>
+        </select>
+        <input type="text" id="username" name="username" placeholder="Roll No" required>
+        <input type="date" id="password" name="password" placeholder="Date Of Birth" required>
+        <button type="submit">Login</button>
+      </form>
+    </div>
+
+    <!-- Logo -->
+    <a href="https://www.vvitguntur.com/" target="_blank">
+      <img src="https://res.cloudinary.com/dy9xcggyt/image/upload/v1736696738/tonfmmzzjhza7xa45s2b.jpg" 
+           alt="VVIT Logo" class="logo">
+    </a>
+
+    <!-- Help Button -->
+    <div class="help-menu">
+      <button id="help-btn"><b>Help</b></button>
+      <div id="email-container" class="email-dropdown">
+        Contact us: <br>
+        <a href="mailto:bonthavijay1807@gmail.com">bonthavijay1807@gmail.com</a>
+      </div>
+    </div>
+
+    <footer>
+      &copy; EduSeat Planner
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById("login").addEventListener("submit", function(event) {
+      event.preventDefault(); // Prevent form submission
+
+      const role = document.getElementById("role").value;
+
+      if (role === "student") {
+        window.location.href = "seat/seat.html"; // Updated path to the seat.html inside the seat folder
+      } else {
+        alert("Login successful! Redirect functionality for faculty/admin not implemented yet.");
+      }
+    });
+  </script>
+
+</body>
+</html>

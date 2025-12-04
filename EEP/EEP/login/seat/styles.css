@@ -1,0 +1,456 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('https://res.cloudinary.com/dy9xcggyt/image/upload/v1741627478/pngtree-students-are-seated-in-an-examination-hall-picture-image_2649869_y3pxdy.png') 
+        no-repeat center center/cover;
+    margin: 0;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Form Container */
+.form-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(255, 0, 0, 0.6);
+    width: 70%;
+    max-width: 700px;
+    text-align: center;
+    animation: fadeSlideIn 0.6s ease-in-out;
+}
+
+/* Logo */
+.logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 120px;
+    height: auto;
+}
+
+/* Help Menu */
+.help-menu {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* Help Button */
+#help-btn {
+    background: linear-gradient(135deg, #ed4e3c, #e49c9c);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    box-shadow: 0px 5px 15px rgba(231, 76, 60, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Hover Effect */
+#help-btn:hover {
+    background: linear-gradient(135deg, #ff6b6b, #e74c3c);
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(231, 76, 60, 0.6);
+}
+
+/* Click Effect */
+#help-btn:active {
+    transform: scale(0.95);
+}
+
+/* Help Dropdown */
+.email-dropdown {
+    display: none;
+    background: rgba(255, 255, 255, 0.98);
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 250px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    font-size: 16px;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Show Dropdown */
+.email-dropdown.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Contact Info */
+.email-dropdown p {
+    font-size: 17px;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+
+.email-dropdown a {
+    color: #2c3e50;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    padding: 5px;
+    transition: color 0.2s ease-in-out;
+}
+
+.email-dropdown a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+/* Form Title */
+h2 {
+    margin-bottom: 25px;
+    color: #222;
+    font-size: 26px;
+    font-weight: bold;
+    animation: bounce 1.5s infinite;
+}
+
+/* Form Layout */
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Input Fields */
+input, select {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Input Focus */
+input:focus, select:focus {
+    border-color: #ff0000;
+    box-shadow: 0px 0px 10px rgba(255, 0, 0, 0.6);
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #f14646;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.2s ease-in-out;
+    box-shadow: 0px 5px 15px rgba(255, 0, 0, 0.4);
+    animation: fadeSlideIn 1s ease-in-out;
+}
+
+button:hover {
+    background-color: #b71c1c;
+    box-shadow: 0px 5px 20px rgba(255, 0, 0, 0.5);
+}
+
+/* Seat Allocation */
+#seat {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    color: #555;
+    box-shadow: inset 0px 3px 8px rgba(247, 82, 82, 0.901);
+}
+
+/* Placeholder */
+#seat::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 18px;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('https://res.cloudinary.com/dy9xcggyt/image/upload/v1741627478/pngtree-students-are-seated-in-an-examination-hall-picture-image_2649869_y3pxdy.png') 
+        no-repeat center center/cover;
+    margin: 0;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Form Container */
+.form-container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(255, 0, 0, 0.6);
+    width: 70%;
+    max-width: 700px;
+    text-align: center;
+    animation: fadeSlideIn 0.6s ease-in-out;
+}
+
+/* Logo */
+.logo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 120px;
+    height: auto;
+}
+
+/* Help Menu */
+.help-menu {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+/* Help Button */
+#help-btn {
+    background: linear-gradient(135deg, #ed4e3c, #e49c9c);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    box-shadow: 0px 5px 15px rgba(231, 76, 60, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Hover Effect */
+#help-btn:hover {
+    background: linear-gradient(135deg, #ff6b6b, #e74c3c);
+    transform: scale(1.05);
+    box-shadow: 0px 8px 20px rgba(231, 76, 60, 0.6);
+}
+
+/* Click Effect */
+#help-btn:active {
+    transform: scale(0.95);
+}
+
+/* Help Dropdown */
+.email-dropdown {
+    display: none;
+    background: rgba(255, 255, 255, 0.98);
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 250px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    font-size: 16px;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+}
+
+/* Show Dropdown */
+.email-dropdown.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Contact Info */
+.email-dropdown p {
+    font-size: 17px;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-bottom: 8px;
+}
+
+.email-dropdown a {
+    color: #2c3e50;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    padding: 5px;
+    transition: color 0.2s ease-in-out;
+}
+
+.email-dropdown a:hover {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+/* Form Title */
+h2 {
+    margin-bottom: 25px;
+    color: #222;
+    font-size: 26px;
+    font-weight: bold;
+    animation: bounce 1.5s infinite;
+}
+
+/* Form Layout */
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+/* Labels */
+label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+/* Input Fields */
+input, select {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.2s, box-shadow 0.2s;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Input Focus */
+input:focus, select:focus {
+    border-color: #ff0000;
+    box-shadow: 0px 0px 10px rgba(255, 0, 0, 0.6);
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #f14646;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.2s ease-in-out;
+    box-shadow: 0px 5px 15px rgba(255, 0, 0, 0.4);
+    animation: fadeSlideIn 1s ease-in-out;
+}
+
+button:hover {
+    background-color: #b71c1c;
+    box-shadow: 0px 5px 20px rgba(255, 0, 0, 0.5);
+}
+
+/* Seat Allocation */
+#seat {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    text-align: center;
+    font-size: 16px;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    color: #555;
+    box-shadow: inset 0px 3px 8px rgba(247, 82, 82, 0.901);
+}
+
+/* Placeholder */
+#seat::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 16px;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-3px); }
+}
